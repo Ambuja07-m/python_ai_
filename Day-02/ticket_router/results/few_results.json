@@ -1,0 +1,52 @@
+[
+    {
+        "ticket_id": "T101",
+        "prediction": {
+            "category": "Billing",
+            "priority": "High",
+            "assigned_team": "Finance Team"
+        },
+        "valid_json": true,
+        "correct": true
+    },
+    {
+        "ticket_id": "T102",
+        "prediction": {
+            "category": "Delivery",
+            "priority": "Medium",
+            "assigned_team": "Logistics Team"
+        },
+        "valid_json": true,
+        "correct": false
+    },
+    {
+        "ticket_id": "T103",
+        "prediction": {
+            "category": "Account Access",
+            "priority": "High",
+            "assigned_team": "Account Support"
+        },
+        "valid_json": true,
+        "correct": false
+    },
+    {
+        "ticket_id": "T104",
+        "prediction": {
+            "category": "Product Issue",
+            "priority": "High",
+            "assigned_team": "Technical Team"
+        },
+        "valid_json": true,
+        "correct": false
+    },
+    {
+        "ticket_id": "T105",
+        "prediction": {
+            "category": "Account Access",
+            "priority": "Medium",
+            "assigned_team": "Account Support"
+        },
+        "valid_json": true,
+        "correct": false
+    }
+]
