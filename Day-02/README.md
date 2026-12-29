@@ -1,4 +1,4 @@
-﻿# Day 02 - Support Ticket Router
+# Day 02 - Support Ticket Router
 
 ## Project Overview
 An AI-based customer support ticket classification project using the Groq API.
@@ -29,8 +29,21 @@ python -m pip install requests
 python .\Day-02\ticket_router\tickets.py
 python .\Day-02\ticket_router\evaluate.py
 
-## Results
-The evaluation program calculates routing accuracy and valid JSON responses out of 5 for both methods.
+## Evaluation Results
+
+| Metric | Zero-shot | Few-shot |
+|---|---:|---:|
+| Valid JSON | 5/5 | 5/5 |
+| Correct Routing | 3/5 | 1/5 |
+| Accuracy | 60% | 20% |
+
+### Observation
+Zero-shot prompting performed better than Few-shot prompting in this experiment.
+
+Both methods generated valid JSON for all five tickets. However, some predictions had incorrect priorities, which reduced routing accuracy.
 
 ## Limitation
-LLMs may misunderstand unclear customer messages and assign an incorrect category or priority.
+LLMs may misunderstand customer messages and assign an incorrect category, priority or team. Results may also vary between API calls.
+
+## Conclusion
+In this experiment, Zero-shot prompting achieved 60% accuracy, while Few-shot prompting achieved 20%. Zero-shot performed better on this set of five support tickets.
